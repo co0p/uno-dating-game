@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="168" viewBox="0 0 120 168" role="img">
+<rect x="1.7999999999999998" y="1.7999999999999998" width="116.4" height="164.4" rx="13.2" fill="#fdfdfd" stroke="#dcdcdc" stroke-width="1.7999999999999998"/>
+<rect x="4.199999999999999" y="4.199999999999999" width="111.60000000000001" height="159.6" rx="11.399999999999999" fill="none" stroke="#1c1c1c" stroke-width="0.8999999999999999" opacity="0.35"/>
+<ellipse cx="22.8" cy="28.8" rx="18.0" ry="15.6" fill="#1c1c1c" transform="rotate(-20 22.8 28.8)"/>
+<ellipse cx="97.2" cy="28.8" rx="18.0" ry="15.6" fill="#1c1c1c" transform="rotate(-20 97.2 28.8)"/>
+<ellipse cx="22.8" cy="139.2" rx="18.0" ry="15.6" fill="#1c1c1c" transform="rotate(-20 22.8 139.2)"/>
+<ellipse cx="97.2" cy="139.2" rx="18.0" ry="15.6" fill="#1c1c1c" transform="rotate(-20 97.2 139.2)"/>
+<text x="21.6" y="35.4" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18.0" font-weight="700" fill="#ffffff">+2</text>
+<text x="96.0" y="35.4" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18.0" font-weight="700" fill="#ffffff">+2</text>
+<g transform="rotate(-20 60.0 80.4)">
+<ellipse cx="60.0" cy="80.4" rx="44.4" ry="28.8" fill="#ffffff" stroke="#1c1c1c" stroke-width="3.6"/>
+<text x="60.0" y="79.2" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24.0" font-weight="800" letter-spacing="1.2" fill="#1c1c1c">+2</text>
+<text x="60.0" y="92.4" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.2" font-weight="600" letter-spacing="0.7" fill="#1c1c1c">TELL ME MORE</text>
+</g>
+</svg>
